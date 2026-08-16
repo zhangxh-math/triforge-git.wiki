@@ -54,7 +54,7 @@ xcode-select --install
 ## 安装 VSIX
 
 ```bash
-code --install-extension ./triforge-git-0.5.0.vsix
+code --install-extension ./triforge-git-0.5.1.vsix
 ```
 
 若 `code` 命令不存在：在 VS Code 命令面板运行“Shell Command: Install 'code' command in PATH”，或通过扩展视图的“从 VSIX 安装…”完成。

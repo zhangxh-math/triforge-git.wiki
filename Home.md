@@ -2,7 +2,7 @@
 
 TriForge Git 是一款面向 GitHub、GitLab 和 Gitea 的 VS Code Git 扩展。它把本地 Git 管理、可视化提交图、跨平台仓库搜索，以及将当前分支一次推送到多个托管平台的流程放进同一个侧边栏。
 
-当前 Wiki 对应 **0.5.0**，扩展 ID 为 `zhangxh-math.triforge-git`。
+当前 Wiki 对应 **0.5.1**，扩展 ID 为 `zhangxh-math.triforge-git`。
 
 ## 项目由来与协作声明
 

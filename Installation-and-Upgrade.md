@@ -26,7 +26,7 @@ git --version
 
 ### 图形界面
 
-1. 下载 `triforge-git-0.5.0.vsix`。
+1. 下载 `triforge-git-0.5.1.vsix`。
 2. 在 VS Code 打开扩展视图。
 3. 点击扩展视图右上角 `…`。
 4. 选择“从 VSIX 安装…”。
@@ -37,13 +37,13 @@ git --version
 Windows PowerShell：
 
 ```powershell
-code --install-extension .\triforge-git-0.5.0.vsix
+code --install-extension .\triforge-git-0.5.1.vsix
 ```
 
 macOS/Linux：
 
 ```bash
-code --install-extension ./triforge-git-0.5.0.vsix
+code --install-extension ./triforge-git-0.5.1.vsix
 ```
 
 安装后，在活动栏查找 TriForge 的分支/合并图标；命令面板中搜索 `TriForge Git` 可查看所有命令。
